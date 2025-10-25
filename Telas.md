@@ -45,3 +45,8 @@ Imagem do card do item:
 
 
 #### Tela de itens
+
+
+### A troca das telas
+
+Imagem que demonstra a troca das telas:
