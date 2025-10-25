@@ -50,3 +50,5 @@ Imagem do card do item:
 ### A troca das telas
 
 Imagem que demonstra a troca das telas:
+
+Vídeo que mostra em funcionamento:
