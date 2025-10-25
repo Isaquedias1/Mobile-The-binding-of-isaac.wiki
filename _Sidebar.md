@@ -4,6 +4,8 @@
 
 [Funções do aplicativo](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Fun%C3%A7%C3%B5es-do-aplicativo)
 
+- [Obejtivo](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Fun%C3%A7%C3%B5es-do-aplicativo#objetivo)
+
 - [Funções](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Fun%C3%A7%C3%B5es-do-aplicativo#fun%C3%A7%C3%B5es)
 
 - [Botões](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Fun%C3%A7%C3%B5es-do-aplicativo#fun%C3%A7%C3%B5es)
