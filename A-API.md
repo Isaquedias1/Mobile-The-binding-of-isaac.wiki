@@ -2,7 +2,7 @@
 
 Nossa dupla escolheu usar uma API que nos entrega imagens do jogo The Binding of Isaac. Será utilizado as seguintes imagens:
 
-- Imagens dos perssonagens
+- Imagens dos personagens
 - Imagens dos chefes
 - Imagens dos itens
 
