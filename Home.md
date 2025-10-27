@@ -6,7 +6,7 @@ Nesta Wiki será mostrado detalhes sobre funcionalidades do aplicativo, sua prot
 
 - [Sumário](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki#sum%C3%A1rio)
 
-[A api](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/A-api)
+[A API](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/A-api)
 
 - [Acesso](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/A-api#acesso)
 
