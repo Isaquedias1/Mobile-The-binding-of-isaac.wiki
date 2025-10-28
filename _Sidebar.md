@@ -4,7 +4,7 @@
 
 [A API](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/API)
 
-- [Acesso](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/A-api#acesso)
+- [Métodos e Dados](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/API#estrutura-dos-métodos-e-dados)
 
 [Funções do aplicativo](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Fun%C3%A7%C3%B5es-do-aplicativo)
 
