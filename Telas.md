@@ -44,7 +44,7 @@ Como widgets temos dentro de todo aplicativo:
 
 - Pesquisa
   
-  A aba de pesquisa vai funcionar como uma espécie de filtro e também para especificar o item escolhido.
+  A barra de pesquisa vai funcionar como uma espécie de filtro e também para especificar o item escolhido.
 
 ---
 
