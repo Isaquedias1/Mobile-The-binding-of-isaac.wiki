@@ -4,7 +4,7 @@ O aplicativo tem objetivo de explicar detalhes sobre os principais aspectos do j
 
 ### Funções
 
-O aplicativo terá alguns botões para fazer a troca de telas dentro do aplicativo.
+O aplicativo terá alguns botões para fazer a troca de telas dentro do aplicativo e também uma barra de pesquisa para o usuário identificar o conteúdo específico com maior facilidade.
 
 #### Botões
 
