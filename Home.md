@@ -25,3 +25,7 @@ Nesta Wiki será mostrado detalhes sobre funcionalidades do aplicativo, sua prot
 - [Imagens](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Telas#imagens)
 
 - [A troca das telas](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/Telas#a-troca-das-telas)
+
+[O aplicativo](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/O-aplicativo)
+
+- [Video do app](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/O-aplicativo#video-do-app)
