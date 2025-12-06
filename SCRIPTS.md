@@ -914,6 +914,21 @@ class _ChefeState extends State<Chefe> {
   }
 }
 ```
+
+Começamos o script `chefe.dart` da mesma forma que fizemos com os personagens: usando um `StatefulWidget`. Isso permite que a tela atualize sozinha assim que os dados chegarem da API, então seguimos o mesmo padrão porque funciona bem para esse tipo de listagem dinâmica.
+
+Depois disso, criamos o método `acharChefes`, que trabalha de forma assíncrona exatamente como o `acharPersonagens`. Aqui a única diferença é que agora ele busca a aba "boss" da API, que é onde ficam os chefes do jogo. Ele faz o `http.get`, espera a resposta do servidor e guarda tudo no final response.
+
+Se o servidor responder com o famoso “Ok” (200), aí sim ele decodifica o JSON, pega a lista dentro de "data" e transforma cada chefão em um objeto da classe Chefes. Tudo isso é colocado dentro do setState para atualizar a tela automaticamente. E, assim como antes, se algo der errado, ele joga uma exceção dizendo que falhou ao carregar o item. Nada de novo aqui — só seguimos o padrão que já estava funcionando.
+
+Logo depois chamamos `acharChefes()` dentro do `initState`, para que os chefes sejam carregados assim que a página abre. Igualzinho ao que fizemos com os personagens.
+
+Na parte visual, seguimos praticamente a mesma estrutura: `MaterialApp`, `Scaffold` e uma `AppBar` transparente com o logo centralizado. A diferença é só a imagem de fundo, que aqui usa o bgEm.png, mas sem mudar o estilo geral da tela.
+
+Dentro do body, mantemos o mesmo esquema do Container com a imagem ao fundo e o GridView.builder para exibir cada chefe. Cada item vira um card clicável com a imagem e o nome do chefe, exatamente como fizemos com os personagens. Encapsulamos tudo num `InkWell` para detectar o clique e, quando o usuário toca no card, enviamos ele para outra página usando o `Navigator.push`.
+
+Ou seja: a lógica é praticamente a mesma — só mudamos a rota da API, a classe (que agora é Chefes) e a imagem de fundo. O resto segue o mesmo padrão porque já estava funcionando direitinho e mantém tudo consistente.
+
 ---
 
 ## Classes.dart (Todas as classes utilizadas)
