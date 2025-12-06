@@ -31,3 +31,5 @@
 - [Main](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#maindart)
 
 - [Menu](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#menudart)
+
+- [Creditos](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#creditosdart)
