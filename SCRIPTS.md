@@ -114,15 +114,16 @@ class MainApp extends StatelessWidget {
   }
 }
 ```
-A main.dart é a página principal do palicativo, sendo o ponto principal que faz a navegação funcionar por ser definida como MainApp. Ela possui uma AppBar que transparente mostrando uma logo fictícia criada pela dupla como uma imagem apenas para complementar a estilização do aplicativo.
+A `main.dart` é a página principal do aplicativo, sendo o ponto principal que faz a navegação funcionar por ser definida como `MainApp`. Ela possui uma `AppBar` transparente mostrando uma logo fictícia criada pela dupla como uma imagem apenas para complementar a estilização do aplicativo.
 
-No body temos uma imagem de fundo com relação ao tema do projeto, temos um card e dois botões que movem o usuário para outras telas e possuem as seguintes características:
+No `Body` temos uma imagem de fundo com relação ao tema do projeto, temos um `Card` e dois botões que movem o usuário para outras telas e possuem as seguintes características:
 
-- O card move para a tela de menu quando clicado. Ele possui uma cor de papel velho para se assemelhar ao seu fundo seguindo a estética do aplicativo e possui uma imagem de um personagem atrelado a ele e um texto logo abaixo dizendo "COMEÇAR?".
+- O `Card` move para a tela de menu quando clicado. Ele possui uma cor de papel velho para se assemelhar ao seu fundo seguindo a estética do aplicativo e possui uma imagem de um personagem atrelado a ele e um texto logo abaixo dizendo "COMEÇAR?".
 
 - O botão move o usuário para a tela de créditos da API quando clicado. Ele possui cores semelhantes a do card presente na mesma tela para não causar desconforto visual, dentro do botão tem um texto dizendo "CRÉDITOS" indicando para onde ele leva.
 
 - o botão voltar tem um texto dizendo "VOLTAR" e quando clicado ele usa o pop(context) que faz voltar para a página anterior.
+
 ---
 
 ## Menu.dart
@@ -320,15 +321,15 @@ class Menu extends StatelessWidget {
   }
 }
 ```
-O menu.dart é acessado após o usuário clicar no card da tela main, ela tem uma estrutura parecida com a anterior só que agora com 3 cards que funcionam como botões que levam para a próxima tela, cada um dos cards possuem imagens salvas dentro da pasta do projeto e tem como principais características:
+O `menu.dart` é acessado após o usuário clicar no card da tela `main`, ela tem uma estrutura parecida com a anterior só que agora com 3 cards que funcionam como botões que levam para a próxima tela, cada um dos cards possuem imagens salvas dentro da pasta do projeto e tem como principais características:
 
 - O primeiro card possui uma imagem do personagem principal do jogo e um texto escrito "PERSONAGENS" indicando a tela que leva quando clicado sendo ela
-Personagens.dart.
+`Personagens.dart`.
 
 - O segundo card segue o mesmo padrão de imagem e texto, sua imagem agora é um chefe do jogo e o seu texto diz "CHEFES", quando clicado leva o usuário
 para a página Chefes.dart.
 
-- O terceiro card possui uma imagem de um item do jogo e um texto dizendo "ITENS" indicando que quando for clicado levará até a página Itens.dart
+- O terceiro card possui uma imagem de um item do jogo e um texto dizendo "ITENS" indicando que quando for clicado levará até a página `Itens.dart`
 
 e por fim temos um botão na parte de baixo de voltar como dito anteriormente.<p></p>
 
@@ -452,7 +453,7 @@ class Creditos extends StatelessWidget {
   }
 }
 ```
-A creditos.dart é uma página simples que se assemelha em estilo com a página main, ela mmostra um grande card que possui um texto explicando sobre o projeto e o uso da API e quando é clicado utiliza do launchUrl que faz ele abrir o endereçõ original da API usada no projeto e possui um botão na parte de baixo de voltar como dito anteriormente.
+A `creditos.dart` é uma página simples que se assemelha em estilo com a página `main`, ela mostra um grande card que possui um texto explicando sobre o projeto e o uso da API e quando é clicado utiliza o `launchUrl` que faz ele abrir o endereço original da API usada no projeto e possui um botão na parte de baixo de voltar como dito anteriormente.
 
 ---
 
@@ -752,7 +753,7 @@ class _ItemState extends State<Item> {
 
 Começamos o script `item.dart` do mesmo jeito que fizemos com personagens e chefes: usando um `StatefulWidget` para permitir que a tela atualize automaticamente assim que a API devolver os dados. Esse padrão já funciona muito bem no seu projeto, então seguimos ele aqui também.
 
-Logo em seguida, criamos o método `acharItem`, que funciona de forma assíncrona e segue praticamente a mesma lógica dos outros métodos que você fez. Ele faz um `http.get`, só que agora acessando a rota "item" da API. Como sempre, o final response fica esperando o servidor responder antes de continuar.
+Logo em seguida, criamos o método `acharItem`, que funciona de forma assíncrona e segue praticamente a mesma lógica dos outros métodos que nós fizemos. Ele faz um `http.get`, só que agora acessando a rota "item" da API. Como sempre, o `final response` fica esperando o servidor responder antes de continuar.
 
 Se o servidor devolver o famoso status 200, nós decodificamos o JSON, pegamos o campo "data" e transformamos tudo em uma lista de objetos Itens, usando o `Itens.fromJson`. Depois disso colocamos tudo dentro do `setState`, assim a tela se reconstrói com os itens carregados. Caso aconteça algum erro, a exceção é lançada com a mesma frase “Falha ao carregar item”, mantendo o padrão do projeto.
 
@@ -766,7 +767,7 @@ Cada card contém a imagem do item carregada com `Image.network` e logo abaixo o
 
 Envolvendo o card temos um `InkWell`, o que deixa ele clicável. Quando o usuário toca nele, chamamos o `Navigator.push` para levar para outra página — exatamente do mesmo jeito que você já fez nas outras classes.
 
-Ou seja: aqui seguimos o mesmo padrão de tudo que você já estruturou antes. A diferença real está só na rota da API, na classe que recebe os dados (Itens) e no fundo que muda conforme o conteúdo da página. Todo o resto mantém o estilo que você já criou, deixando o projeto bem organizado e consistente.
+Ou seja: aqui seguimos o mesmo padrão de tudo que nós já estruturamos antes. A diferença real está só na rota da API, na classe que recebe os dados (Itens) e no fundo que muda conforme o conteúdo da página. Todo o resto mantém o estilo que nós já criamos.
 
 
 ---
