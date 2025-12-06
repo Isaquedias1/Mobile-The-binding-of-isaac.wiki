@@ -749,6 +749,26 @@ class _ItemState extends State<Item> {
   }
 }
 ```
+
+Começamos o script `item.dart` do mesmo jeito que fizemos com personagens e chefes: usando um `StatefulWidget` para permitir que a tela atualize automaticamente assim que a API devolver os dados. Esse padrão já funciona muito bem no seu projeto, então seguimos ele aqui também.
+
+Logo em seguida, criamos o método `acharItem`, que funciona de forma assíncrona e segue praticamente a mesma lógica dos outros métodos que você fez. Ele faz um `http.get`, só que agora acessando a rota "item" da API. Como sempre, o final response fica esperando o servidor responder antes de continuar.
+
+Se o servidor devolver o famoso status 200, nós decodificamos o JSON, pegamos o campo "data" e transformamos tudo em uma lista de objetos Itens, usando o `Itens.fromJson`. Depois disso colocamos tudo dentro do `setState`, assim a tela se reconstrói com os itens carregados. Caso aconteça algum erro, a exceção é lançada com a mesma frase “Falha ao carregar item”, mantendo o padrão do projeto.
+
+No `initState`, chamamos o `acharItem()` logo que a página é inicializada — igualzinho ao que fizemos com personagens e chefes.
+
+A parte visual segue totalmente o mesmo estilo das outras telas, só mudando a imagem de fundo (agora é a bgIt.png). Continuamos com o `MaterialApp` e o `Scaffold`, a `AppBar` transparente com o logo centralizado e uma altura maior, deixando o visual consistente em todas as páginas.
+
+Dentro do corpo (body), usamos novamente um `Container` com a imagem de fundo e o `GridView.builder` para listar os itens. Cada item aparece dentro de um Card com borda personalizada, cor, sombra e arredondamento — tudo igual às páginas anteriores, justamente para manter sua identidade visual.
+
+Cada card contém a imagem do item carregada com `Image.network` e logo abaixo o nome do item. Tudo organizado dentro de uma coluna, centralizado e com o mesmo estilo de texto dos outros menus.
+
+Envolvendo o card temos um `InkWell`, o que deixa ele clicável. Quando o usuário toca nele, chamamos o `Navigator.push` para levar para outra página — exatamente do mesmo jeito que você já fez nas outras classes.
+
+Ou seja: aqui seguimos o mesmo padrão de tudo que você já estruturou antes. A diferença real está só na rota da API, na classe que recebe os dados (Itens) e no fundo que muda conforme o conteúdo da página. Todo o resto mantém o estilo que você já criou, deixando o projeto bem organizado e consistente.
+
+
 ---
 
 ##  Chefes.dart
