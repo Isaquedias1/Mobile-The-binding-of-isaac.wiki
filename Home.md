@@ -29,3 +29,5 @@ Nesta Wiki será mostrado detalhes sobre funcionalidades do aplicativo, sua prot
 [O aplicativo](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/O-aplicativo)
 
 - [Video do app](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/O-aplicativo#video-do-app)
+
+[Scripts](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS)
