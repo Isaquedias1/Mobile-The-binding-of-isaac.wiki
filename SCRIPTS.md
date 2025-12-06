@@ -1010,3 +1010,17 @@ class Itens {
   }
 }
 ```
+
+Nesse arquivo nós criamos as classes que representam os dados que vêm da API. Basicamente, fazemos um “modelo” para cada tipo de informação que queremos trabalhar dentro do app. É como se estivéssemos dizendo ao Flutter: “Quando eu receber um personagem, ele vai ter exatamente esses campos aqui.”
+
+Começando pela classe `Personagens`, ela possui quatro variáveis: id, `name`, `url` e `spriteUrl`. Todas são opcionais (String?) porque a API pode, em algum caso, não devolver algum valor — então deixamos o código mais seguro. O construtor simples serve para montar um personagem “na mão”, se precisarmos.
+
+Depois vem o `Personagens.fromJson`, que é onde tudo realmente acontece quando recebemos os dados da API. Ele pega cada chave do JSON (`id`, `name`, `url`, sprite_url) e coloca nos campos correspondentes da classe. Ou seja: é ele que transforma aquele texto cru do JSON em um objeto organizado que o Flutter entende e consegue trabalhar.
+
+Logo abaixo temos o `toJson`, que faz o caminho inverso: transforma o objeto de volta em JSON, caso algum dia você precise enviar dados para algum servidor. Ele cria um `Map` e preenche com os mesmos valores. Mesmo que você ainda não use, já está pronto caso precise no futuro.
+
+A classe `Chefes` segue exatamente a mesma estrutura — porque a API entrega praticamente os mesmos campos para chefes e personagens. A única diferença é que agora o modelo representa os chefes que você usa na outra parte do projeto. Como o formato do `JSON` é igual, o padrão também é igual.
+
+A classe Itens vem na mesma lógica. Ela recebe os mesmos tipos de dados (`id`, `name`, `url`, `sprite_url`), e novamente usamos o mesmo esquema de `fromJson` e `toJson`. Isso deixa seu projeto bem padronizado e muito mais fácil de manter depois, já que cada categoria de dados (personagens, chefes e itens) segue exatamente o mesmo molde.
+
+---
