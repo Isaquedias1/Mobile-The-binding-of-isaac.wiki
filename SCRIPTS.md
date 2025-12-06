@@ -575,6 +575,17 @@ class _PersonState extends State<Person> {
 }
 ```
 
+Começamos o script `personagens.dart` fazendo com que ela receba `widget` `stateful` que é um widget mutável. Isso vai permitir a atualização de configurações dentro da página. 
+
+Logo em seguida criámos o parâmetro `acharPersonagens` que funcionária de assíncrona esperando que o http.get pegue os dados mantidos dentro da API na aba `"Characters"`. Isso caso a API estivesse funcionando. Nota-se que ela apenas funcionará após o servidor ter respondido, isso sendo feito com o `final response`. Então, caso responda ele retornará uma resposta "Ok" (200) então ele retorna uma resposta em `Json` então retornamos "Data" em uma lista e colocamos o objeto personagem em Personagens, mas caso dê erro ele envia uma mensagem como forma de exceção "Falha ao carregar item".
+
+Buscamos logo em seguida todos os dados. Depois disso, no método build, construímos toda a interface da página.
+Começamos com um MaterialApp, seguido de um Scaffold que define a estrutura principal da tela. A AppBar é personalizada com fundo transparente, maior altura e o logo centralizado.
+No corpo da página colocamos um Container com uma imagem de fundo, e dentro dele utilizamos um `GridView.builder` para exibir todos os personagens retornados pela API. Cada item do grid é um Card clicável `(InkWell)`, mostrando a imagem `(Image.network)` e o nome do personagem.
+Ao clicar em qualquer card, o usuário é levado para outra página usando `Navigator.push`, permitindo navegar aos detalhes do personagem.
+
+
+---
 ## Itens.dart
 
 ```csharp
