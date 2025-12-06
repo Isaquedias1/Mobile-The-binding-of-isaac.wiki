@@ -330,7 +330,8 @@ para a página Chefes.dart.
 
 - O terceiro card possui uma imagem de um item do jogo e um texto dizendo "ITENS" indicando que quando for clicado levará até a página Itens.dart
 
-e por fim temos um botão na parte de baixo de voltar como dito anteriormente.
+e por fim temos um botão na parte de baixo de voltar como dito anteriormente.<p></p>
+
 ---
 
 ## Creditos.dart
@@ -452,6 +453,7 @@ class Creditos extends StatelessWidget {
 }
 ```
 A creditos.dart é uma página simples que se assemelha em estilo com a página main, ela mmostra um grande card que possui um texto explicando sobre o projeto e o uso da API e quando é clicado utiliza do launchUrl que faz ele abrir o endereçõ original da API usada no projeto e possui um botão na parte de baixo de voltar como dito anteriormente.
+
 ---
 
 ## Personagens.dart
