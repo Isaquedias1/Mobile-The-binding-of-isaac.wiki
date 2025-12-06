@@ -39,3 +39,5 @@
 - [Itens](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#itensdart)
 
 - [Chefes](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#chefesdart)
+
+- [Classes](https://github.com/Isaquedias1/Mobile-The-binding-of-isaac/wiki/SCRIPTS#classesdart-todas-as-classes-utilizadas)
