@@ -1,3 +1,5 @@
+O objetivo do aplicativo era passar informações de uma API, porém no dia 05/12 ela caiu e perdemos o acesso a ela impedindo a possibilidade de demonstrar o aplicativo funcionando por completo.
+
 O aplicativo foi feito da forma descrita nas páginas anteriores, suas funções seguem as mesmas tendo listas de personagens, itens e chefes em suas respectivas telas e abaixo será apresentado imagens do aplicativo finalizado e um resumo de sua função:
 
 #### Menu
