@@ -116,6 +116,19 @@ class MainApp extends StatelessWidget {
 ```
 ---
 
+A main.dart é a página principal do palicativo, sendo o ponto principal que faz a navegação funcionar por ser definida como MainApp. Ela possui uma AppBar
+que transparente mostrando uma logo fictícia criada pela dupla como uma imagem apenas para complementar a estilização do aplicativo.
+
+No body temos uma imagem de fundo com relação ao tema do projeto, temos um card e dois botões que movem o usuário para outras telas e possuem as seguintes 
+características:
+
+- O card move para a tela de menu quando clicado. Ele possui uma cor de papel velho para se assemelhar ao seu fundo seguindo
+a estética do aplicativo e possui uma imagem de um personagem atrelado a ele e um texto logo abaixo dizendo "COMEÇAR?".
+
+- O botão move o usuário para a tela de créditos da API quando clicado. Ele possui cores semelhantes a do card presente na mesma tela para não causar desconforto visual,
+dentro do botão tem um texto dizendo "CRÉDITOS" indicando para onde ele leva.
+
+- o botão voltar tem um texto dizendo "VOLTAR" e quando clicado ele usa o pop(context) que faz voltar para a página anterior.
 
 ## Menu.dart
 
@@ -314,6 +327,19 @@ class Menu extends StatelessWidget {
 ```
 ---
 
+O menu.dart é acessado após o usuário clicar no card da tela main, ela tem uma estrutura parecida com a anterior só que agora com 3 cards que 
+funcionam como botões que levam para a próxima tela, cada um dos cards possuem imagens salvas dentro da pasta do projeto e tem como pricipais características:
+
+- O primeiro card possui uma imagem do personagem principal do jogo e um texto escrito "PERSONAGENS" indicando a tela que leva quando clicado sendo ela
+Personagens.dart.
+
+- O segundo card segue o mesmo padrão de imagem e texto, sua imagem agora é um chefe do jogo e o seu texto diz "CHEFES", quando clicado leva o usuário
+para a página Chefes.dart.
+
+- O terceiro card possui uma imagem de um item do jogo e um texto dizendo "ITENS" indicando que quando for clicado levará até a página Itens.dart
+
+e por fim temos um botão na parte de baixo de voltar como dito anteriormente.
+
 ## Creditos.dart
 ```csharp
 import 'package:flutter/material.dart';
@@ -433,6 +459,11 @@ class Creditos extends StatelessWidget {
 }
 ```
 ---
+
+A creditos.dart é uma página simples que se assemelha em estilo com a página main, ela mmostra um grande card que possui um texto explicando sobre o projeto
+e o uso da API e quando é clicado utiliza do launchUrl que faz ele abrir o endereçõ original da API usada no projeto e possui um botão na parte de baixo
+de voltar como dito anteriormente.
+
 ## Personagens.dart
 
 ```csharp
