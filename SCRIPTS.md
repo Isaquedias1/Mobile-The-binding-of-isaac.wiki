@@ -715,3 +715,228 @@ class _ItemState extends State<Item> {
   }
 }
 ```
+---
+
+##  Chefes.dart
+
+```csharp
+import 'dart:convert';
+import 'package:api_tboi/personagens.dart';
+import 'package:flutter/material.dart';
+import 'package:api_tboi/classes.dart';
+import 'package:http/http.dart' as http;
+
+void main() {
+  runApp(const Chefe());
+}
+
+class Chefe extends StatefulWidget {
+  const Chefe({super.key});
+
+  @override
+  State<Chefe> createState() => _ChefeState();
+}
+
+class _ChefeState extends State<Chefe> {
+  List<Chefes> chefes = List.empty();
+
+  void acharChefes() async {
+    final response = await http.get(
+      Uri.parse("https://isaac.jamesmcfadden.co.uk/api/v1/boss"),
+    );
+
+    if (response.statusCode == 200) {
+      // Se o servidor retornar uma resposta OK, decodifica o JSON
+      final data = json.decode(response.body);
+      setState(() {
+        chefes = (data["data"] as List)
+            .map((chefes) => Chefes.fromJson(chefes))
+            .toList();
+      });
+    } else {
+      // Se a requisição falhar, lance uma exceção
+      throw Exception('Falha ao carregar item');
+    }
+  }
+
+  @override
+  void initState() {
+
+    super.initState();
+    acharChefes();
+  }
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        extendBodyBehindAppBar: true,
+        appBar: AppBar(
+          backgroundColor: const Color.fromARGB(0, 0, 0, 0),
+          elevation: 0,
+          centerTitle: true,
+          // Aumenta a altura da AppBar
+          toolbarHeight: 120,
+          title: Image.asset(
+            'assets/img/logo.png', // coloque o nome que você definir
+            fit: BoxFit.contain,
+            height: 120,
+          ),
+        ),
+
+        body: Container(
+          decoration: BoxDecoration(
+            image: DecorationImage(
+              image: AssetImage('assets/img/bgEm.png'),
+              fit: BoxFit.cover,
+            ),
+          ),
+          padding: const EdgeInsets.all(20.0),
+          child:GridView.builder(
+            itemCount: chefes.length,
+            gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+              crossAxisCount: 2,
+              crossAxisSpacing: 2,
+              mainAxisSpacing: 2,
+              childAspectRatio: 0.75,
+            ),
+            physics: NeverScrollableScrollPhysics(),
+            itemBuilder: (context, index) {
+              return SizedBox(
+                width: 200,
+                height: 70,
+                child: Center(
+                  child: InkWell(
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const Person(),
+                        ),
+                      );
+                    },
+                    child: Card(
+                      shape: RoundedRectangleBorder(
+                        side: BorderSide(
+                          color: const Color.fromARGB(175, 77, 39, 28),
+                          width: 2.0,
+                        ),
+                        borderRadius: BorderRadius.circular(16.0),
+                      ),
+                      color: Color.fromARGB(186, 202, 186, 178),
+                      elevation: 4.0,
+                      child: Center(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Image.network(
+                              chefes[index].spriteUrl ?? "",
+                              height: 200,
+                              width: 900,
+                            ),
+                            SizedBox(height: 2),
+                            Text(
+                              chefes[index].name ?? "",
+                              style: TextStyle(
+                                color: const Color.fromARGB(255, 27, 9, 0),
+                                fontSize: 30,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            },
+          ),
+        ),
+      ),
+    );
+  }
+}
+```
+---
+
+## Classes.dart (Todas as classes utilizadas)
+
+```csharp
+class Personagens {
+  String? id;
+  String? name;
+  String? url;
+  String? spriteUrl;
+
+  Personagens({this.id, this.name, this.url, this.spriteUrl});
+
+  Personagens.fromJson(Map<String, dynamic> json) {
+    id = json['id'];
+    name = json['name'];
+    url = json['url'];
+    spriteUrl = json['sprite_url'];
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = <String, dynamic>{};
+    data['id'] = id;
+    data['name'] = name;
+    data['url'] = url;
+    data['sprite_url'] = spriteUrl;
+    return data;
+  }
+}
+
+
+class Chefes {
+  String? id;
+  String? name;
+  String? url;
+  String? spriteUrl;
+
+  Chefes({this.id, this.name, this.url, this.spriteUrl});
+
+  Chefes.fromJson(Map<String, dynamic> json) {
+    id = json['id'];
+    name = json['name'];
+    url = json['url'];
+    spriteUrl = json['sprite_url'];
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = <String, dynamic>{};
+    data['id'] = id;
+    data['name'] = name;
+    data['url'] = url;
+    data['sprite_url'] = spriteUrl;
+    return data;
+  }
+}
+
+class Itens {
+  String? id;
+  String? name;
+  String? url;
+  String? spriteUrl;
+
+  Itens({this.id, this.name, this.url, this.spriteUrl});
+
+  Itens.fromJson(Map<String, dynamic> json) {
+    id = json['id'];
+    name = json['name'];
+    url = json['url'];
+    spriteUrl = json['sprite_url'];
+  }
+
+  Map<String, dynamic> toJson() {
+    final Map<String, dynamic> data = <String, dynamic>{};
+    data['id'] = id;
+    data['name'] = name;
+    data['url'] = url;
+    data['sprite_url'] = spriteUrl;
+    return data;
+  }
+}
+```
