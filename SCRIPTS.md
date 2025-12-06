@@ -23,7 +23,7 @@ class MainApp extends StatelessWidget {
           // Aumenta a altura da AppBar
           toolbarHeight: 120,
           title: Image.asset(
-            'assets/img/logo.png', // coloque o nome que você definir
+            'assets/img/logo.png', 
             fit: BoxFit.contain,
             height: 120,
           ),
