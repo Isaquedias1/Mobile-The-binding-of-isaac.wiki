@@ -23,10 +23,6 @@ Essa tela vai mostrar uma lista de personagens com imagem e nome de cada um, o u
 
 <!-- Colocar a imagem da página no teste aqui -->
 
-Aqui podemos ver o método que fazia a lista funcionar:
-
-<!-- Colocar a imagem do código aqui -->
-
 #### Chefes
 Essa tela vai mostrar uma lista de chefes com imagem e nome de cada um e ao clicar levará o usuário para ver as informações como vida e ataques do chefe do jogo.
 
@@ -34,19 +30,11 @@ Essa tela vai mostrar uma lista de chefes com imagem e nome de cada um e ao clic
 
 <!-- Colocar a imagem da página no teste aqui -->
 
-Aqui podemos ver o método que fazia a lista funcionar:
-
-<!-- Colocar a imagem do código aqui -->
-
 #### Itens
 Essa tela vai mostrar uma lista de itens com imagem e nome de cada um quando clicar sobre um dos itens vai receber informações como, bônus que o item entrega, suas vantagens e como obter este item.
 
 ##### Imagens:
 
 <!-- Colocar a imagem da página no teste aqui -->
-
-Aqui podemos ver o método que fazia a lista funcionar:
-
-<!-- Colocar a imagem do código aqui -->
 
 ### Video do app
