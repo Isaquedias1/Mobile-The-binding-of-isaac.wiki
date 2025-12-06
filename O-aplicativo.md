@@ -38,3 +38,8 @@ Essa tela vai mostrar uma lista de itens com imagem e nome de cada um quando cli
 <!-- Colocar a imagem da página no teste aqui -->
 
 ### Video do app
+
+
+https://github.com/user-attachments/assets/bbe76874-605e-4ceb-a5c4-9fb7de4b9b61
+
+
